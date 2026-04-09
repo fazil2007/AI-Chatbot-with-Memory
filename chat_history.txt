@@ -1,0 +1,6 @@
+You: hello
+Bot: Hi! How can I help you?
+You: hi
+Bot: I didn't understand that.
+You: good morning
+Bot: I didn't understand that.
