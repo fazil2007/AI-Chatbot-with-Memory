@@ -14,5 +14,15 @@ It can respond to user input and remembers past conversations.
 - Python
 - Tkinter
 
+## 🎤 Voice Features
+- Speech recognition (user can speak)
+- Text-to-speech (bot replies with voice)
+- Microphone support
+
+## 🖥️ GUI Features
+- Chat bubbles UI
+- Send button + Voice button
+- Real-time interaction
+
 ## ▶️ Run
 python chatbot.py
